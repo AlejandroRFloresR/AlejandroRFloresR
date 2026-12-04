@@ -16,9 +16,8 @@ I have **5+ years of IT support** in a 24/7 university hospital and I build web 
 
 > The systems above were built for my employer, so their code is private. Happy to walk through them in an interview.
 
-### 🌱 Currently
-- Learning **Azure** and **DevOps** practices (CI/CD, Infrastructure as Code)
-- Building a personal project with **Docker** + **GitHub Actions**
+### 🌱 Currently learning
+- **Azure** (AZ-900) and **DevOps** practices: containers, CI/CD and Infrastructure as Code
 
 ### 📫 Contact
 Reach me on [LinkedIn](https://www.linkedin.com/in/alejandro-flores-1200).

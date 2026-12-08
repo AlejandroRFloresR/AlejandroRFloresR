@@ -2,7 +2,7 @@
 
 **Technical Support Engineer & Full-Stack Developer** based in Mendoza, Argentina (UTC-3) · Open to remote work
 
-I have **5+ years of IT support** in a 24/7 university hospital and I build web applications with **Laravel** and **React**. I like solving problems end to end: from a broken workstation or network issue to a bug inside the code.
+I have **5+ years of IT support** in a university hospital and I build web applications with **Laravel** and **React**. I like solving problems end to end: from a broken workstation or network issue to a bug inside the code.
 
 ### 🛠️ What I work with
 - **Development:** PHP, Laravel, JavaScript, React, MySQL, REST APIs, Git
